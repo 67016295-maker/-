@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ โรงเรียนสามพรานวิทยา",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียนสามพรานวิทยา 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส พร้อมป้ายชื่ออาคารภาษาไทย ระบบซูมกล้อง และแถบปรับเวลากลางวัน-กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
